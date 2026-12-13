@@ -1,14 +1,15 @@
 ---
 slug: pt-br/real-world-development/vscode
-title: "VS Code"
+title: "Visual Studio Code"
+description: "Use o modo de agente do Copilot Chat no VS Code, conecte ferramentas MCP e trabalhe com agentes personalizados em um fluxo realista de desenvolvimento."
 authors:
   - geektrainer
 lastUpdated: 2026-06-30
 ---
 
-O **[GitHub Copilot Chat](https://code.visualstudio.com/docs/copilot/chat/copilot-chat)** no VS Code traz o GitHub Copilot para o editor de código que você já usa. Trabalhando no Visual Studio Code (e no GitHub Codespaces), você conduzirá o Copilot Chat no modo de agente, conectará ferramentas externas por meio do MCP e contará com agentes personalizados — tudo sem sair do IDE, onde o Copilot tem uma visão completa dos arquivos, do terminal e dos problemas.
+O **[GitHub Copilot Chat](https://code.visualstudio.com/docs/copilot/chat/copilot-chat)** no VS Code traz o GitHub Copilot para o editor de código que você já usa. No Visual Studio Code e no GitHub Codespaces, você usará o Copilot Chat no modo de agente, conectará ferramentas externas por meio do MCP e trabalhará com agentes personalizados — tudo sem sair do IDE, onde o Copilot tem acesso aos arquivos, ao terminal e aos problemas.
 
-Você começará adicionando instruções personalizadas e observando o Copilot segui-las; depois, usará o modo de agente para criar uma funcionalidade de filtragem que abrange a interface, a camada de dados e os testes. Em seguida, conectará o servidor MCP do Playwright e deixará o Copilot controlar um navegador para testar a funcionalidade antes de abrir um pull request. Por fim, revisará e usará um agente personalizado para o trabalho de acessibilidade e, então, monitorará, orientará e iterará sobre as alterações do Copilot — tudo sem sair do editor.
+Você começará adicionando instruções personalizadas e observando o Copilot segui-las; depois, usará o modo de agente para criar uma funcionalidade de filtragem na interface, na camada de dados e nos testes. Em seguida, conectará o servidor Playwright MCP e deixará o Copilot controlar um navegador para testar a funcionalidade antes de abrir uma pull request. Por fim, revisará e usará um agente personalizado para o trabalho de acessibilidade e monitorará, orientará e iterará sobre as alterações do Copilot — tudo sem sair do editor.
 
 ## Exercícios
 
@@ -17,7 +18,7 @@ Você começará adicionando instruções personalizadas e observando o Copilot 
 | [0. Pré-requisitos][ex0] | Configuração | Crie seu repositório e seu codespace |
 | [1. Instruções personalizadas][ex1] | Contexto | Adicione e verifique instruções personalizadas no VS Code |
 | [2. Modo de agente][ex2] | Geração de código | Crie uma funcionalidade de filtragem com o modo de agente |
-| [3. MCP com Playwright][ex3] | Ferramentas externas | Teste a funcionalidade em um navegador com o servidor MCP do Playwright |
+| [3. MCP com Playwright][ex3] | Ferramentas externas | Teste a funcionalidade em um navegador com o servidor Playwright MCP |
 | [4. Agentes personalizados][ex4] | Agentes especializados | Revise e use agentes personalizados |
 | [5. Gerenciamento de agentes][ex5] | Monitoramento | Monitore e oriente sessões de agentes |
 | [6. Iteração][ex6] | Revisão | Revise o trabalho do Copilot localmente e escolha os próximos passos |

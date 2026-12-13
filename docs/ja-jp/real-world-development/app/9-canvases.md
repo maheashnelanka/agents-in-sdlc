@@ -27,9 +27,9 @@ Tailspin Toys には、データベースを確認するためのキャンバス
 
 一般的な例は次のとおりです。
 
-- 1日の計画を立て、Issue と pull request に優先順位を付けるための **Markdown canvases**。
-- ユーザーとエージェントがカードを追加し、作業を列間で移動する **Agentic kanban boards**。
-- リポジトリの重要な Issue と繰り返し現れるテーマをまとめる **Issue triage boards**。
+- 1日の計画を立て、Issue と pull request に優先順位を付けるための **Markdown キャンバス**。
+- ユーザーとエージェントがカードを追加し、作業を列間で移動する **エージェント型 Kanban ボード**。
+- リポジトリの重要な Issue と繰り返し現れるテーマをまとめる **Issue トリアージボード**。
 
 ## キャンバスを使用する理由
 
